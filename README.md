@@ -1,8 +1,8 @@
-# Ball-Survival_Privacy-Policy
-This is the Privacy Policy of "Ball Survival"
+# Ball-Survivors_Privacy-Policy
+This is the Privacy Policy of "Ball Survivors"
 
 
-# Ball Survival — Privacy Policy
+# Ball Survivors — Privacy Policy
 
 Effective date: 2026-12-13
 
@@ -12,7 +12,7 @@ Effective date: 2026-12-13
 
 ## English
 
-Ball Survival ("the app") is developed by WOOYOUNG LEE.
+Ball Survivors ("the app") is developed by WOOYOUNG LEE.
 
 **The app does not collect, store, or share any personal information.**
 
@@ -30,7 +30,7 @@ Ball Survival ("the app") is developed by WOOYOUNG LEE.
 
 ## 한국어
 
-Ball Survival(이하 "앱")은 WOOYOUNG LEE가 개발했습니다.
+Ball Survivors(이하 "앱")은 WOOYOUNG LEE가 개발했습니다.
 
 **이 앱은 어떠한 개인정보도 수집, 저장, 공유하지 않습니다.**
 
@@ -48,7 +48,7 @@ Ball Survival(이하 "앱")은 WOOYOUNG LEE가 개발했습니다.
 
 ## 日本語
 
-Ball Survival(以下「本アプリ」)は WOOYOUNG LEE が開発しました。
+Ball Survivors(以下「本アプリ」)は WOOYOUNG LEE が開発しました。
 
 **本アプリは、個人情報を一切収集、保存、共有しません。**
 
@@ -66,7 +66,7 @@ Ball Survival(以下「本アプリ」)は WOOYOUNG LEE が開発しました。
 
 ## 简体中文
 
-Ball Survival(以下简称"本应用")由 WOOYOUNG LEE 开发。
+Ball Survivors(以下简称"本应用")由 WOOYOUNG LEE 开发。
 
 **本应用不收集、不存储、不共享任何个人信息。**
 
